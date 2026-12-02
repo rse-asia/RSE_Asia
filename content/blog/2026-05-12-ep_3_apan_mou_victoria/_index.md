@@ -6,7 +6,6 @@ date: 2026-05-28
 authors:
   - "Jyoti Bhogal"
   - "Victoria F Caplan"
-  - "Saranjeet Kaur"
   
 categories:
   - Research Software Engineering
