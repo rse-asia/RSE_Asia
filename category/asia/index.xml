@@ -1,4 +1,260 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Asia | RSE Asia Association</title><link>https://rse-asia.github.io/RSE_Asia/category/asia/</link><atom:link href="https://rse-asia.github.io/RSE_Asia/category/asia/index.xml" rel="self" type="application/rss+xml"/><description>Asia</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-uk</language><lastBuildDate>Mon, 15 Jun 2026 00:00:00 +0000</lastBuildDate><image><url>https://rse-asia.github.io/RSE_Asia/media/logo_hu17244638682352019415.png</url><title>Asia</title><link>https://rse-asia.github.io/RSE_Asia/category/asia/</link></image><item><title>Research Software Asia Australia 2025</title><link>https://rse-asia.github.io/RSE_Asia/rsaa/rsaa25/</link><pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/rsaa/rsaa25/</guid><description>&lt;p>&lt;a class="rse rse-join" href="https://rseaa.org/RSEAA25"> &lt;strong>Read more here →&lt;strong>&lt;/a>&lt;/p></description></item><item><title>Research Software Asia Australia 2026</title><link>https://rse-asia.github.io/RSE_Asia/rsaa/rsaa26/</link><pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/rsaa/rsaa26/</guid><description>&lt;p>&lt;a class="rse rse-join" href="https://rseaa.org/"> &lt;strong>Read more here →&lt;strong>&lt;/a>&lt;/p></description></item><item><title>Research Software Engineering Asia Australia 2022</title><link>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa22/</link><pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa22/</guid><description>&lt;p>&lt;a class="rse rse-join" href="https://rseaa.org/RSEAA22"> &lt;strong>Read more here →&lt;strong>&lt;/a>&lt;/p></description></item><item><title>Research Software Engineering Asia Australia 2023</title><link>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa23/</link><pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa23/</guid><description>&lt;p>&lt;a class="rse rse-join" href="https://rseaa.org/RSEAA23"> &lt;strong>Read more here →&lt;strong>&lt;/a>&lt;/p></description></item><item><title>Research Software Engineering Asia Australia 2024</title><link>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa24/</link><pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa24/</guid><description>&lt;p>&lt;a class="rse rse-join" href="https://rseaa.org/RSEAA24"> &lt;strong>Read more here →&lt;strong>&lt;/a>&lt;/p></description></item><item><title>Episode 3: Role of Libraries in Research Support for Scientific Software</title><link>https://rse-asia.github.io/RSE_Asia/blog/2026-05-12-ep_3_apan_mou_victoria/</link><pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/blog/2026-05-12-ep_3_apan_mou_victoria/</guid><description>&lt;p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Asia | RSE Asia Association</title><link>https://rse-asia.github.io/RSE_Asia/category/asia/</link><atom:link href="https://rse-asia.github.io/RSE_Asia/category/asia/index.xml" rel="self" type="application/rss+xml"/><description>Asia</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-uk</language><lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://rse-asia.github.io/RSE_Asia/media/logo_hu17244638682352019415.png</url><title>Asia</title><link>https://rse-asia.github.io/RSE_Asia/category/asia/</link></image><item><title>Case study: Research Software and National Research and Education Networks (NRENs)</title><link>https://rse-asia.github.io/RSE_Asia/blog/2026-11-27-case_study_rs_and_nrens/</link><pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/blog/2026-11-27-case_study_rs_and_nrens/</guid><description>&lt;p>&lt;em>Funding: The work towards this Case Study has been partly supported by the Institute of Research Software’s Further Development Fund. I would like to extend my sincere gratitude to the Institute for the same!&lt;/em>&lt;/p>
+&lt;h2 id="executive-summary">Executive summary&lt;/h2>
+&lt;p>Research software already supports the activities that bring &lt;a href="https://apan.net/" target="_blank" rel="noopener">Asia Pacific Advanced Network’s (APAN’s)&lt;/a> members together. Environmental researchers combine satellite imagery and sensor readings, libraries help teams share reusable code, and technical specialists connect research teams to data and computing services. Across the &lt;a href="https://rse-asia.github.io/RSE_Asia/event/" target="_blank" rel="noopener">six Research Software and NRENs in Asia conversations&lt;/a>, participants described work that often sits across several teams and job titles. That makes it difficult for researchers to find help and for institutions to see who maintains the software, what skills the work requires and where support is missing.&lt;/p>
+&lt;p>&lt;a href="https://rse-asia.github.io/RSE_Asia/" target="_blank" rel="noopener">RSE Asia&lt;/a> would be happy to convene a cross-disciplinary exchange with willing &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2025-06-28-nren_rse/" target="_blank" rel="noopener">NRENs&lt;/a>, associated or other universities, libraries, research institutes, APAN, and RSE communities worldwide. Partners could bring a current support challenge, try a practice developed together and share what it takes to make that practice work locally. Each institution would retain responsibility for its own software, staff and governance. The exchange could make the work of developing, documenting and maintaining software more visible and give institutions evidence for allocating time, recognising contributions and designing roles.&lt;/p>
+&lt;p>In the UK, the &lt;a href="https://www.software.ac.uk/" target="_blank" rel="noopener">Institute for Research Software&lt;/a>, the &lt;a href="https://society-rse.org/" target="_blank" rel="noopener">Society of Research Software Engineering&lt;/a>, various university RSE teams and d&lt;a href="https://www.ukri.org/opportunity/ukri-digital-research-technical-professional-skills-networkplus/" target="_blank" rel="noopener">igital research technical professional (dRTP) networks&lt;/a> offer routes for peer learning and career development. &lt;a href="https://www.ukri.org/" target="_blank" rel="noopener">UK Research and Innovation (UKRI)&lt;/a> provides a funding and policy perspective. These can help where participants identify access or connectivity barriers.&lt;/p>
+&lt;h2 id="1-background-and-scope">1. Background and scope&lt;/h2>
+&lt;p>This case study is written as part of an extension of &lt;a href="https://www.software.ac.uk/fellowship-programme/jyoti-bhogal" target="_blank" rel="noopener">my 2025 Fellowship from the Institute for Research Software&lt;/a> work on the research software engineering landscape in Asia. RSE Asia, founded through the &lt;a href="https://book.the-turing-way.org/collaboration/research-infrastructure-roles/rse-personal-story/" target="_blank" rel="noopener">Open Life Science programme in 2021&lt;/a>, provides a community for people who develop and support research software across the region. Saranjeet Kaur Bhogal’s earlier article asked &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2025-06-28-nren_rse/" target="_blank" rel="noopener">whether NRENs could act as focal points for those communities where institutional provision varies&lt;/a>. This case study examines what such a role could involve in practice.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="" srcset="
+/RSE_Asia/blog/2026-11-27-case_study_rs_and_nrens/RSE_Asia_scriberia_hu1016638137394955871.webp 400w,
+/RSE_Asia/blog/2026-11-27-case_study_rs_and_nrens/RSE_Asia_scriberia_hu5527279236104921929.webp 760w,
+/RSE_Asia/blog/2026-11-27-case_study_rs_and_nrens/RSE_Asia_scriberia_hu13055607514350184327.webp 1200w"
+src="https://rse-asia.github.io/RSE_Asia/RSE_Asia/blog/2026-11-27-case_study_rs_and_nrens/RSE_Asia_scriberia_hu1016638137394955871.webp"
+width="760"
+height="587"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>&lt;em>Figure 1: &lt;em>RSE Asia Community joins the International RSE Network&lt;/em>. The illustration accompanies the account of RSE Asia’s formation during Open Life Science and shows how a new community can build international relationships.. This illustration is created by Scriberia with The Turing Way community, used under a CC-BY 4.0 licence. DOI &lt;a href="https://doi.org/10.5281/zenodo.13882307" target="_blank" rel="noopener">10.5281/zenodo.13882307&lt;/a>.&lt;/em>&lt;/p>
+&lt;p>APAN is both an organisation representing participating networks and an international backbone connecting research and education networks. It supports research collaboration through working groups and two conferences each year. In July 2025, &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2025-08-04-apan_mou/" target="_blank" rel="noopener">RSE Asia and APAN signed a memorandum of understanding (MoU) at APAN60&lt;/a> in Hong Kong. The public announcement establishes a commitment to collaborate in promoting RSE.&lt;/p>
+&lt;p>I delivered &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/" target="_blank" rel="noopener">six community conversations and a complementary DataCite webinar&lt;/a>. The project published blogs and linked &lt;a href="https://youtube.com/playlist?list=PLXF5Kv17s1ra7q29R4dV8dGSSyTiMt1bf&amp;amp;si=ivmRt-bBRY6XdEsl" target="_blank" rel="noopener">YouTube recordings&lt;/a> for the first three episodes and the webinar. The episode resulted in &lt;a href="https://zenodo.org/communities/rse-asia-association/records?q=&amp;amp;l=list&amp;amp;p=1&amp;amp;s=10&amp;amp;sort=newest" target="_blank" rel="noopener">co-created resource sheets shared openly on Zenodo&lt;/a>.&lt;/p>
+&lt;h2 id="2-methods-and-evidence">2. Methods and evidence&lt;/h2>
+&lt;p>The original proposal established the rationale for exploring NRENs as hosts, and reviewer feedback informed the UK analysis. The case draws primarily on the completed engagement. The source material was read thematically for the research problem, the support people already provide, the organisations positioned to act, and the conditions required to sustain that support. Official documentation anchors claims about organisational remit and current services. Here is my analysis of the proposed functions and pilots:&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th style="text-align: left">Engagement&lt;/th>
+&lt;th style="text-align: left">Evidence and contribution to the case&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="text-align: left">Episode 1 · Connecting NRENs and Research Software in Asia&lt;/td>
+&lt;td style="text-align: left">APAN General Manager Liana Jacinta Jaganathan discussed connectivity, working groups and collaboration across economies. &lt;a href="https://rse-asia.github.io/RSE_Asia/event/2026-02-10_ep-1-apan_conversation/" target="_blank" rel="noopener">Event&lt;/a> · &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2026-02-11_ep_1_apan_mou_liana/" target="_blank" rel="noopener">Blog&lt;/a> · &lt;a href="https://www.youtube.com/watch?v=9GFiXWLxUz0" target="_blank" rel="noopener">Recording&lt;/a> · &lt;a href="https://doi.org/10.5281/zenodo.18846080" target="_blank" rel="noopener">Resource sheet&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">Episode 2 · Research Software and Environmental Research in Asia&lt;/td>
+&lt;td style="text-align: left">Veerachai Tanpipat discussed environmental data, applied software and handover challenges. &lt;a href="https://rse-asia.github.io/RSE_Asia/event/2026-3-10_ep-2-open_sharing/" target="_blank" rel="noopener">Event&lt;/a> · &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2026-03-11_ep_2_apan_mou_veerachai/" target="_blank" rel="noopener">Blog&lt;/a> · &lt;a href="https://youtu.be/2hmrBJ9k53c" target="_blank" rel="noopener">Recording&lt;/a> · &lt;a href="https://doi.org/10.5281/zenodo.20408237" target="_blank" rel="noopener">Resource sheet&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">Episode 3 · Role of Libraries in Research Support for Scientific Software&lt;/td>
+&lt;td style="text-align: left">Victoria F. Caplan, HKUST Library, described technical work, learning and practical support in libraries. &lt;a href="https://rse-asia.github.io/RSE_Asia/event/2026-05-12_ep-3-library/" target="_blank" rel="noopener">Event&lt;/a> · &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2026-05-12-ep_3_apan_mou_victoria/" target="_blank" rel="noopener">Blog&lt;/a> · &lt;a href="https://www.youtube.com/watch?v=MbvTgTJMTtg" target="_blank" rel="noopener">Recording&lt;/a> · &lt;a href="https://doi.org/10.5281/zenodo.20510761" target="_blank" rel="noopener">Resource sheet&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">Complementary webinar · Connecting Research Software to the Scholarly Record with DataCite&lt;/td>
+&lt;td style="text-align: left">Mohamad Mostafa discussed persistent identifiers, metadata and software citation. &lt;a href="https://rse-asia.github.io/RSE_Asia/event/2026-04-14_datacite_webinar/" target="_blank" rel="noopener">Event&lt;/a> · &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2026-04-14_webinar_datacite/" target="_blank" rel="noopener">Blog&lt;/a> · &lt;a href="https://www.youtube.com/watch?v=XPJnX9FB5fA" target="_blank" rel="noopener">Recording&lt;/a> · &lt;a href="https://doi.org/10.5281/zenodo.23270134" target="_blank" rel="noopener">Resource sheet&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">Episode 4 · Open science, research infrastructure and collaboration&lt;/td>
+&lt;td style="text-align: left">Su Nee Goh, Nanyang Technological University (NTU), discussed research data policy, software planning and licensing.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">Episode 5 · Open science and changing roles in research support&lt;/td>
+&lt;td style="text-align: left">Jinxia Huang, National Science Library, Chinese Academy of Sciences, described adapting an East Asian open science infrastructure study to local contexts.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">Episode 6 · Research software across borders&lt;/td>
+&lt;td style="text-align: left">Markus Buckhorn, former APAN General Manager, discussed data distribution, translating research needs and the sustainability of shared infrastructure. &lt;a href="https://apan.net/about/history/" target="_blank" rel="noopener">APAN leadership history&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="3-findings">3. Findings&lt;/h2>
+&lt;h3 id="31-regional-coordination-works-when-partners-adapt-it-locally">3.1 Regional coordination works when partners adapt it locally&lt;/h3>
+&lt;p>In &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2026-02-11_ep_1_apan_mou_liana/" target="_blank" rel="noopener">Episode 1&lt;/a>, the guest Liana explained how APAN’s working groups bring disciplines and economies together.&lt;/p>
+&lt;div class="alert alert-note">
+&lt;div>
+&lt;div style="font-size:1.5em;">❝&lt;/div>
+&lt;div style="text-align: center; font-size: 1.5em; font-style: italic;">
+Infrastructure without software is like a highway without vehicles.
+&lt;/div>
+&lt;div style="font-size:1.5em; text-align: right;">❞ &lt;/div>
+&lt;p>&amp;ndash; Liana Jacinta Jaganathan, APAN General Manager&lt;/p>
+&lt;/div>
+&lt;/div>
+&lt;p>APAN’s &lt;a href="https://apan.net/elements/working-groups/oscr/" target="_blank" rel="noopener">Open Science Collaborative &amp;amp; Resource Working Group (OSCR)&lt;/a> already refers to covering open science collaboration, repositories, and data discovery.&lt;/p>
+&lt;p>Together with a disciplinary working group, it could offer a route to share software practices that have been tried in specific research settings. In Episode 5, Dr. Jinxia Huang described adapting the global open science infrastructure framework for East Asian governance and funding contexts. She said the survey used English, Chinese, Japanese and Korean to reach services and communities less visible in English-language sources. &lt;a href="https://www.unesco.org/en/articles/design-and-delivery-mapping-open-science-infrastructure-and-interoperability-practices-east-asia" target="_blank" rel="noopener">UNESCO’s project notice&lt;/a> supports the regional mapping scope. Huang also described the problems of sustaining infrastructure through short project cycles and coordinating across different governance regimes. A regional software initiative could keep a small common set of fields for recording services and contributions while allowing local language, role titles and referral arrangements. An initial workflow should use data already cleared for sharing, with each partner confirming access and reuse conditions under its own arrangements.&lt;/p>
+&lt;h3 id="32-libraries-can-help-turn-software-policy-into-research-practice">3.2 Libraries can help turn software policy into research practice&lt;/h3>
+&lt;p>In &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2026-05-12-ep_3_apan_mou_victoria/" target="_blank" rel="noopener">Episode 3&lt;/a>, Victoria Caplan described how small projects such as the &lt;a href="https://library.hkust.edu.hk/" target="_blank" rel="noopener">HKUST Library&lt;/a>’s &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2026-05-12-ep_3_apan_mou_victoria/" target="_blank" rel="noopener">open-access journal finder and data dashboards&lt;/a> allowed staff to apply their technical skills. “&lt;em>There’s praxis, the unity of theory and action,”&lt;/em> she said, describing the value of using training on real work. For a hub, this suggests pairing training with a live research task and allocating work time for participants to apply the skills.&lt;/p>
+&lt;p>In Episode 4, Su Nee Goh described how &lt;a href="https://libguides.ntu.edu.sg/rdm/code" target="_blank" rel="noopener">Nanyang Technological University&amp;rsquo;s research data practices&lt;/a> developed through policy, planning, repository support, and staff advice. She discussed exploring software questions in an existing planning process to keep administrative work proportionate. NTU’s published guide already provides guidance on sharing and licensing research code in its institutional context. For a hub, this supports a joint triage model. A librarian or data steward can discuss deposit and metadata, an RSE can assess whether software is usable and maintainable, and the institution’s designated intellectual property or research governance staff can resolve permissions.&lt;/p>
+&lt;p>The &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2026-04-14_webinar_datacite/" target="_blank" rel="noopener">DataCite webinar&lt;/a> identified a complementary step. A citable release with structured metadata can connect a software version to creators, related research outputs and, where appropriate, the software’s development record. A &lt;a href="https://support.datacite.org/docs/software-citation-and-reuse" target="_blank" rel="noopener">service could help teams&lt;/a> prepare a versioned release, record contributors accurately, and link it to the paper and data it supports. Those records can make contributions easier to find and cite. Promotion panels and employers still need criteria for recognising maintenance, documentation and collaborative engineering.&lt;/p>
+&lt;h3 id="33-visible-work-becomes-a-viable-role-through-staffing-and-recognition-decisions">3.3 Visible work becomes a viable role through staffing and recognition decisions&lt;/h3>
+&lt;p>Markus Buckhorn recalled finding software and infrastructure work inside research teams that institutional leaders struggled to describe across their organisations. He also described hiring people with research experience who could explain requirements and translate between researchers and technical teams. This points to two functions a hub could immediately test: keeping a record of previously hard-to-find work and offering a named point of contact who can help a researcher identify the right expertise. &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2026-03-11_ep_2_apan_mou_veerachai/" target="_blank" rel="noopener">Episode 2&lt;/a>’s handover problem shows what to record alongside job titles: recurring maintenance tasks, who performs them, what happens at the end of a grant and which gaps repeated requests reveal.&lt;/p>
+&lt;p>Institutions could use those records to revise job descriptions, allocate time for shared engineering, cost maintenance in grant proposals or fund a shared post where demand justifies it. Managers should review whether software contributions are recognised in appraisal and whether junior staff and students can hand over responsibility. &lt;a href="https://www.education.gov.au/ncris" target="_blank" rel="noopener">Buckhorn’s discussion of Australia’s National Collaborative Research Infrastructure Strategy&lt;/a> provides a comparator for pooling support around common research needs. Its national funding arrangements are specific to Australia. What can be adopted is the practice of identifying shared demand, costing ongoing operations, and collecting evidence of research value.&lt;/p>
+&lt;h3 id="34-environmental-research-workflows-expose-the-work-behind-connectivity">3.4 Environmental research workflows expose the work behind connectivity&lt;/h3>
+&lt;p>APAN’s &lt;a href="https://apan.net/elements/working-groups/disaster-mitigation/" target="_blank" rel="noopener">Disaster Mitigation Working Group&lt;/a> already convenes infrastructure providers and specialists around practical workflows. In &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2026-03-11_ep_2_apan_mou_veerachai/" target="_blank" rel="noopener">Episode 2&lt;/a>, Dr. Veerachai Tanpipat described combining satellite imagery, ground observations and hydrological measurements, as well as collaborations in which students helped implement applications for operational users. He identified documentation as a recurring problem when contributors leave. Software support in this setting includes explaining input provenance, testing transformations, recording dependencies, and helping a second team reproduce the workflow. The people doing that work may hold titles such as scientist, student or infrastructure specialist.&lt;/p>
+&lt;p>Episode 6 offered a historical parallel. Buckhorn described &lt;a href="https://doi.org/10.1093/bioinformatics/bth219" target="_blank" rel="noopener">Bio-Mirror&lt;/a>, an initiative that used software and distributed mirrors to improve access to large public bioinformatics datasets. The published project account supports the distributed approach. The relevant precedent is a service built jointly around a research bottleneck, with domain needs guiding the network and software design. For the proposed exchange, the lesson is to let research teams define the problem and agree with infrastructure and software partners on the support they need. The environmental and bioinformatics examples illustrate that approach across domains.&lt;/p>
+&lt;h2 id="4-discussion">4. Discussion&lt;/h2>
+&lt;h3 id="41-a-hub-model-for-apan-and-willing-nrens">4.1 A hub model for APAN and willing NRENs&lt;/h3>
+&lt;p>A hub can be a coordinated route to expertise, with each partner taking responsibility for a defined part of the work. APAN already has routes for bringing disciplines and infrastructure providers together. Its members differ in mandate, budget and staffing. APAN encourages some of its &lt;a href="https://apan.net/membership/current-members/" target="_blank" rel="noopener">members&lt;/a> or working groups like &lt;a href="https://apan.net/apan-th/" target="_blank" rel="noopener">ThaiREN&lt;/a> and lists an established link between UniNet/ThaiREN and the &lt;a href="https://apan.net/elements/working-groups/oscr/" target="_blank" rel="noopener">Open and Data Sharing (OSCR) working group&lt;/a> through its co-chair(s). APAN encourages listing &lt;a href="https://www.aarnet.edu.au/eduroam" target="_blank" rel="noopener">AARNet&lt;/a> as its Australian member, and AARNet documents its national operation of eduroam. These examples show two starting points for coordination: relationships with a research domain and delivery of a shared technical service. Specific software support would require a separate agreement with each provider.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th style="text-align: left">Level&lt;/th>
+&lt;th style="text-align: left">Possible functions and partners&lt;/th>
+&lt;th style="text-align: left">Conditions for delivery&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="text-align: left">Regional - RSE Asia and APAN&lt;/td>
+&lt;td style="text-align: left">Use an OSCR meeting session to identify reusable workflows. RSE Asia co-designs peer clinics, records recurring needs and shares examples with communities beyond APAN.&lt;/td>
+&lt;td style="text-align: left">The working group suggests a named coordinator between APAN meetings, time for multiregional participation and an agreed review date.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">National - willing NREN and research partners&lt;/td>
+&lt;td style="text-align: left">Offer a named contact and service directory. Route requests to campus RSEs, libraries or compute providers. Where mandated and resourced, provide access and data-transfer support or coordinate a shared training offer.&lt;/td>
+&lt;td style="text-align: left">Approved service scope, partner referral agreement and response expectations. A small NREN can convene and refer. A provider with more capacity can agree to operate a specific service.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">Institutional - universities and research organisations&lt;/td>
+&lt;td style="text-align: left">Domain teams specify and validate workflows. RSEs review, test and document them. Libraries advise on metadata, citation and deposit. Research offices and managers assign ownership, fund maintenance, and review job design.&lt;/td>
+&lt;td style="text-align: left">Named service and code owners, protected staff time, approval for sharing, maintenance budget and a handover or retirement route.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h3 id="42-collaboration-across-disciplines-and-regions">4.2 Collaboration across disciplines and regions&lt;/h3>
+&lt;p>RSE Asia and APAN could invite universities with established RSE teams, smaller institutions, research institutes, libraries, compute facilities and NRENs to a six-month peer exchange. The idea could be adopted or disseminated by the RSE Association of Australia and New Zealand, Society of Research Software Engineering, US-RSE, RSSE Africa, European communities such as de-RSE to invite partners to co-design the exchange, rotate facilitation, choose workable meeting times and support asynchronous or multilingual participation where feasible.&lt;/p>
+&lt;p>Participants would bring examples from their own disciplines and jointly choose a small set of recurring issues, such as getting initial software advice, making contributions citable, budgeting for maintenance or recognising technical work in career progression. Each group could try one jointly developed practice in its own setting, such as a software planning checklist, a named referral route or a way to record maintenance work in workload planning. Participating teams would retain stewardship of their software and decide what examples and materials they could share. At the six-month review, compare which practices were tried, who could access support, what changed and what staff time or funding would be needed to continue.&lt;/p>
+&lt;h3 id="43-uk-application">4.3 UK application&lt;/h3>
+&lt;p>The UK can contribute several models for organising software support and learn from how APAN working groups connect specialist and disciplinary communities across institutions with different resources. &lt;a href="https://www.jisc.ac.uk/get-involved/digital-research-community-group" target="_blank" rel="noopener">Jisc&lt;/a> operates &lt;a href="https://www.jisc.ac.uk/janet" target="_blank" rel="noopener">Janet&lt;/a>, the UK research and education network, and its digital research community offers a route to research infrastructure and IT teams. Where the exchange identifies a shared access, connectivity or service discovery problem, those teams could help diagnose it. The &lt;a href="https://www.software.ac.uk/" target="_blank" rel="noopener">Institute for Research Software&lt;/a>, the &lt;a href="https://society-rse.org/" target="_blank" rel="noopener">Society of Research Software Engineering&lt;/a>, university teams and skills networks are the closest fit for professional practice and careers. UKRI’s Digital Research Technical Professional Skills &lt;a href="https://www.ukri.org/opportunity/ukri-digital-research-technical-professional-skills-networkplus/" target="_blank" rel="noopener">NetworkPlus&lt;/a> programme provides a precedent for supporting skills and career development across disciplines and institutions.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th style="text-align: left">UK example&lt;/th>
+&lt;th style="text-align: left">Practice to compare or share&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="text-align: left">&lt;a href="https://www.ucl.ac.uk/research-innovation/advanced-research-computing/collaborations-and-consultancy" target="_blank" rel="noopener">UCL Advanced Research Computing&lt;/a>&lt;/td>
+&lt;td style="text-align: left">A central team spanning RSE, infrastructure, data science and stewardship. Its drop-ins and collaborations illustrate routes from initial advice to project support.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">&lt;a href="https://research-it.manchester.ac.uk/services/research-software-engineering/" target="_blank" rel="noopener">University of Manchester Research IT&lt;/a>&lt;/td>
+&lt;td style="text-align: left">Embedding RSEs within research groups illustrates how centrally organised expertise can support day-to-day work in a discipline.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">&lt;a href="https://www.epcc.ed.ac.uk/whats-happening/articles/professional-skills-development-rses-specialising-hpc" target="_blank" rel="noopener">EPCC, University of Edinburgh&lt;/a>&lt;/td>
+&lt;td style="text-align: left">The UNIVERSE-HPC training frameworks illustrate how to develop skills for RSEs specialising in high-performance computing.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">King’s College London- &lt;a href="https://www.kcl.ac.uk/artshums/research/kings-digital-lab" target="_blank" rel="noopener">Digital lab&lt;/a> and &lt;a href="https://docs.er.kcl.ac.uk/community/rse/" target="_blank" rel="noopener">RSE community&lt;/a>&lt;/td>
+&lt;td style="text-align: left">King’s Digital Lab offers a faculty-based humanities example. The central e-Research team’s community initiative illustrates how practitioners in different parts of a university can connect.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">&lt;a href="https://www.rse.ox.ac.uk/" target="_blank" rel="noopener">University of Oxford&lt;/a>&lt;/td>
+&lt;td style="text-align: left">OxRSE offers advice on software and infrastructure plans and collaborates on software development, providing examples of different levels of support.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">&lt;a href="https://www.imperial.ac.uk/research-software-engineering/scale-up/" target="_blank" rel="noopener">SCALE-UP Network&lt;/a>&lt;/td>
+&lt;td style="text-align: left">This UKRI-funded partnership led by Imperial College London links community, careers and skills across digital research technical professions.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>The Institute for Research Software and the &lt;a href="https://society-rse.org/" target="_blank" rel="noopener">Society&lt;/a> could convene local universities with different levels of RSE capacity, alongside libraries, research computing teams, and &lt;a href="https://www.imperial.ac.uk/research-software-engineering/scale-up/" target="_blank" rel="noopener">SCALE-UP&lt;/a> at various levels. Partners could compare how researchers find support and how institutions recognise contributions made under different job titles. One shared output could be an annotated set of examples covering central and embedded support, progression criteria and ways to cost maintenance. &lt;a href="https://www.ukri.org/news/new-funding-to-support-research-technical-professionals/" target="_blank" rel="noopener">UKRI programme&lt;/a> teams could use the resulting examples in discussions about workforce and infrastructure investment. Jisc could bring infrastructure teams into the discussion where their expertise matches a documented need. The case study proposes these partnerships for discussion with the organisations concerned.&lt;/p>
+&lt;h2 id="5-recommendations-and-dissemination">5. Recommendations and dissemination&lt;/h2>
+&lt;p>The timings suggested in the recommendations is indicative and begins if and when the relevant partners agree to take part.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th style="text-align: left">Proposed action&lt;/th>
+&lt;th style="text-align: left">Potential lead and partners&lt;/th>
+&lt;th style="text-align: left">First deliverable&lt;/th>
+&lt;th style="text-align: left">Timing&lt;/th>
+&lt;th style="text-align: left">Observable sign of progress&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="text-align: left">Agree scope and participation&lt;/td>
+&lt;td style="text-align: left">APAN and RSE Asia, with willing NRENs, working groups and international RSE communities&lt;/td>
+&lt;td style="text-align: left">Short brief covering shared questions, facilitation and staff time&lt;/td>
+&lt;td style="text-align: left">Months 0-2&lt;/td>
+&lt;td style="text-align: left">Partners from different disciplines, regions and institution types name contacts and choose concerns to explore.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">Run the peer exchange&lt;/td>
+&lt;td style="text-align: left">Participating universities, research institutes, libraries, RSE communities and infrastructure teams&lt;/td>
+&lt;td style="text-align: left">Two peer sessions and a shared set of practice examples&lt;/td>
+&lt;td style="text-align: left">Months 2-6&lt;/td>
+&lt;td style="text-align: left">Participants record how they tried or adapted a practice locally and what support they needed.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">Document role and career implications&lt;/td>
+&lt;td style="text-align: left">Participating institutions, RSE Asia, the Institute for Research Software and dRTP networks&lt;/td>
+&lt;td style="text-align: left">Examples of recurring work, role descriptions, workload recognition and maintenance costing&lt;/td>
+&lt;td style="text-align: left">Months 3-6&lt;/td>
+&lt;td style="text-align: left">At least one institution reviews how it records contributions, allocates work or supports progression.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">Adapt UK practices into the exchange&lt;/td>
+&lt;td style="text-align: left">Institute for Research Software, the UK Society, university RSE teams and SCALE-UP, with UKRI and Jisc invited for relevant discussions&lt;/td>
+&lt;td style="text-align: left">A UK roundtable and a short contribution to the shared resource&lt;/td>
+&lt;td style="text-align: left">Months 2-6&lt;/td>
+&lt;td style="text-align: left">Participants document what they can apply locally and which barriers need institutional, infrastructure or funding action.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align: left">Share findings and agree follow-up&lt;/td>
+&lt;td style="text-align: left">Project lead and RSE Asia with APAN, the Institute for Research Software and exchange partners&lt;/td>
+&lt;td style="text-align: left">Case study and short brief tailored to working groups, practitioners and funders&lt;/td>
+&lt;td style="text-align: left">Share on approval. Review findings after month 6.&lt;/td>
+&lt;td style="text-align: left">Partners record follow-up decisions, named leads and the resources needed.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>The reports could be first shared with the APAN and the Institute for Research Software. The APAN working groups and meetings could be a platform to reach network operators and disciplinary leads. Practical examples could be shared through RSE Asia and international discussion can be sought through partner RSE associations. In the UK, the main channels to reach practitioners could be the Institute’s &lt;a href="https://www.software.ac.uk/collaborations-workshops" target="_blank" rel="noopener">Collaborations Workshop&lt;/a> or community channels and the &lt;a href="https://rsecon26.society-rse.org/" target="_blank" rel="noopener">Society of Research Software Engineering’s conference&lt;/a>. Career and skills findings could be shared through SCALE-UP, university RSE leads and UKRI’s digital research infrastructure programme contacts. Jisc’s digital research community could be used for findings relevant to connectivity, access and infrastructure coordination.&lt;/p>
+&lt;h2 id="6-conclusion-and-limitations-and-conclusion">6. Conclusion and limitations and conclusion&lt;/h2>
+&lt;p>This is a qualitative case study of invited conversations and community-generated materials. It illustrates plausible functions and delivery conditions. Coverage varies by economy, discipline and type of organisation. The evidence provides no representative workforce estimate or measured effect on recruitment, career progression or software sustainability. The publicly described MoU provides a route to explore collaboration. The six conversations and associated materials are evidence of engagement. The proposed services, staffing and pilots require agreement and resources.&lt;/p>
+&lt;p>APAN and RSE Asia can start by asking interested institutions and RSE communities what support problems they have in common and which organisations are equipped to address them. Comparing how partners apply shared practices in their own settings will help identify where coordination helps, where a local team needs resources and where employers and funders can better recognise the people who sustain research software.&lt;/p>
+&lt;h2 id="7-references">7. References&lt;/h2>
+&lt;ul>
+&lt;li>AARNet. (n.d.). &lt;a href="https://www.aarnet.edu.au/eduroam" target="_blank" rel="noopener">&lt;em>eduroam&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Asia Pacific Advanced Network. (n.d.-a). &lt;a href="https://apan.net/about/" target="_blank" rel="noopener">&lt;em>About&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Asia Pacific Advanced Network. (n.d.-b). &lt;a href="https://apan.net/apan-th/" target="_blank" rel="noopener">&lt;em>APAN-TH&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Asia Pacific Advanced Network. (n.d.-c). &lt;a href="https://apan.net/membership/current-members/" target="_blank" rel="noopener">&lt;em>Current Members&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Asia Pacific Advanced Network. (n.d.-d). &lt;a href="https://apan.net/elements/working-groups/disaster-mitigation/" target="_blank" rel="noopener">&lt;em>Disaster Mitigation&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Asia Pacific Advanced Network. (n.d.-e). &lt;a href="https://apan.net/about/history/" target="_blank" rel="noopener">&lt;em>History&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Asia Pacific Advanced Network. (n.d.-f). &lt;a href="https://apan.net/elements/working-groups/oscr/" target="_blank" rel="noopener">&lt;em>Open Science Collaborative &amp;amp; Resource (OSCR)&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Australian Government Department of Education. (n.d.). &lt;a href="https://www.education.gov.au/ncris" target="_blank" rel="noopener">&lt;em>National Collaborative Research Infrastructure Strategy&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Bhogal, S. K. (2025). &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2025-06-28-nren_rse/" target="_blank" rel="noopener">&lt;em>Can National Research and Education Networks (NRENs) be a focal point for Research Software Engineers in some regions?&lt;/em>&lt;/a> RSE Asia Association.&lt;/li>
+&lt;li>DataCite. (n.d.). &lt;a href="https://support.datacite.org/docs/software-citation-and-reuse" target="_blank" rel="noopener">&lt;em>Software Citation and Reuse&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>EPCC, University of Edinburgh. (n.d.). &lt;a href="https://www.epcc.ed.ac.uk/whats-happening/articles/professional-skills-development-rses-specialising-hpc" target="_blank" rel="noopener">&lt;em>Professional skills development for RSEs specialising in HPC&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Gilbert, D., et al. (2004). Bio-Mirror project for public bio-data distribution. &lt;em>Bioinformatics, 20&lt;/em>(17), 3238–3240. &lt;a href="https://academic.oup.com/bioinformatics/article/20/17/3238/185801" target="_blank" rel="noopener">https://doi.org/10.1093/bioinformatics/bth219&lt;/a>&lt;/li>
+&lt;li>Imperial College London and partners. (n.d.). &lt;a href="https://www.imperial.ac.uk/research-software-engineering/scale-up/" target="_blank" rel="noopener">&lt;em>The SCALE-UP Network&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Institute for Research Software. (n.d.). &lt;a href="https://www.software.ac.uk/fellowship-programme/jyoti-bhogal" target="_blank" rel="noopener">&lt;em>Jyoti Bhogal&lt;/em> 2025 Fellowship profile&lt;/a>.&lt;/li>
+&lt;li>Jisc. (n.d.-a). &lt;a href="https://www.jisc.ac.uk/get-involved/digital-research-community-group" target="_blank" rel="noopener">&lt;em>Digital research community group&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Jisc. (n.d.-b). &lt;a href="https://www.jisc.ac.uk/janet" target="_blank" rel="noopener">&lt;em>Janet Network&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>King’s College London. (n.d.-a). &lt;a href="https://www.kcl.ac.uk/artshums/research/kings-digital-lab" target="_blank" rel="noopener">&lt;em>King’s Digital Lab&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>King’s College London. (n.d.-b). &lt;a href="https://docs.er.kcl.ac.uk/community/rse/" target="_blank" rel="noopener">&lt;em>Research Software Engineering&lt;/em> Community page&lt;/a>.&lt;/li>
+&lt;li>Manchester Research IT. (n.d.). &lt;a href="https://research-it.manchester.ac.uk/services/research-software-engineering/" target="_blank" rel="noopener">&lt;em>Research Software Engineering&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>National Science Library, Chinese Academy of Sciences. (2025). &lt;a href="https://www.las.cas.cn/news/fwcx/202504/t20250417_7600253.html" target="_blank" rel="noopener">&lt;em>Project award announcement for the East Asia open science infrastructure study&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>NTU Library. (n.d.). &lt;a href="https://libguides.ntu.edu.sg/rdm/code" target="_blank" rel="noopener">&lt;em>Research Data Management - Research Software and Code&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>Oxford Research Software Engineering Group. (n.d.).&lt;a href="https://www.rse.ox.ac.uk/" target="_blank" rel="noopener">Home&lt;/a>.&lt;/li>
+&lt;li>Research Software Engineers International. (n.d.). &lt;a href="https://researchsoftware.org/assoc.html" target="_blank" rel="noopener">&lt;em>Associations&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>RSE Asia Association. (2025). &lt;a href="https://rse-asia.github.io/RSE_Asia/blog/2025-08-04-apan_mou/" target="_blank" rel="noopener">&lt;em>RSE Asia signs its first MoU&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>The Turing Way Community. (n.d.). &lt;a href="https://book.the-turing-way.org/collaboration/research-infrastructure-roles/rse-personal-story/" target="_blank" rel="noopener">&lt;em>Research Software Engineering Personal Story&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>The Turing Way Community and Scriberia. (2024). &lt;em>Illustrations from The Turing Way: Shared under CC-BY 4.0 for reuse&lt;/em> (Version 13) &lt;a href="https://zenodo.org/records/13882307" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.13882307&lt;/a>.&lt;/li>
+&lt;li>UCL Advanced Research Computing. (n.d.). &lt;a href="https://www.ucl.ac.uk/research-innovation/advanced-research-computing/collaborations-and-consultancy" target="_blank" rel="noopener">&lt;em>Collaborations and consultancy&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>UK Research and Innovation. (n.d.). &lt;a href="https://www.ukri.org/opportunity/ukri-digital-research-technical-professional-skills-networkplus/" target="_blank" rel="noopener">&lt;em>UKRI Digital Research Technical Professional Skills NetworkPlus&lt;/em>&lt;/a>.&lt;/li>
+&lt;li>UNESCO. (n.d.). &lt;a href="https://www.unesco.org/en/articles/design-and-delivery-mapping-open-science-infrastructure-and-interoperability-practices-east-asia" target="_blank" rel="noopener">&lt;em>Design and Delivery of Mapping Open Science Infrastructure and Interoperability Practices in East Asia&lt;/em>&lt;/a>.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;div class="alert alert-note">
+&lt;div>
+&lt;h3 id="learn-more-about-us">&lt;strong>Learn more about us&lt;/strong>&lt;/h3>
+&lt;p>If you have any questions about, please reach out to us at:
+&lt;a href="mailto:rse.asia.association@gmail.com">rse.asia.association@gmail.com&lt;/a>.
+For more information and to join upcoming events, visit:&lt;/p>
+&lt;ul>
+&lt;li>Website: &lt;a href="https://rse-asia.github.io/RSE_Asia/" target="_blank" rel="noopener">https://rse-asia.github.io/RSE_Asia/&lt;/a>&lt;/li>
+&lt;li>For the latest news, events, activities, and opportunities, follow us on our &lt;a href="https://www.linkedin.com/company/rse-asia-association/" target="_blank" rel="noopener">LinkedIn page&lt;/a>&lt;/li>
+&lt;li>To join the RSE Asia community, please fill out our short &lt;a href="https://forms.gle/494GYGFTvYSpfbjj7" target="_blank" rel="noopener">Community Membership Form&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;/div>
+&lt;/div></description></item><item><title>Research Software Asia Australia 2025</title><link>https://rse-asia.github.io/RSE_Asia/rsaa/rsaa25/</link><pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/rsaa/rsaa25/</guid><description>&lt;p>&lt;a class="rse rse-join" href="https://rseaa.org/RSEAA25"> &lt;strong>Read more here →&lt;strong>&lt;/a>&lt;/p></description></item><item><title>Research Software Asia Australia 2026</title><link>https://rse-asia.github.io/RSE_Asia/rsaa/rsaa26/</link><pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/rsaa/rsaa26/</guid><description>&lt;p>&lt;a class="rse rse-join" href="https://rseaa.org/"> &lt;strong>Read more here →&lt;strong>&lt;/a>&lt;/p></description></item><item><title>Research Software Engineering Asia Australia 2022</title><link>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa22/</link><pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa22/</guid><description>&lt;p>&lt;a class="rse rse-join" href="https://rseaa.org/RSEAA22"> &lt;strong>Read more here →&lt;strong>&lt;/a>&lt;/p></description></item><item><title>Research Software Engineering Asia Australia 2023</title><link>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa23/</link><pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa23/</guid><description>&lt;p>&lt;a class="rse rse-join" href="https://rseaa.org/RSEAA23"> &lt;strong>Read more here →&lt;strong>&lt;/a>&lt;/p></description></item><item><title>Research Software Engineering Asia Australia 2024</title><link>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa24/</link><pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/rsaa/rseaa24/</guid><description>&lt;p>&lt;a class="rse rse-join" href="https://rseaa.org/RSEAA24"> &lt;strong>Read more here →&lt;strong>&lt;/a>&lt;/p></description></item><item><title>Episode 3: Role of Libraries in Research Support for Scientific Software</title><link>https://rse-asia.github.io/RSE_Asia/blog/2026-05-12-ep_3_apan_mou_victoria/</link><pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate><guid>https://rse-asia.github.io/RSE_Asia/blog/2026-05-12-ep_3_apan_mou_victoria/</guid><description>&lt;p>
 &lt;figure >
 &lt;div class="d-flex justify-content-center">
 &lt;div class="w-100" >&lt;img alt="Episode 3 banner" srcset="
