@@ -287,7 +287,7 @@ Throughout the meetup, the guest, the facilitators, and the participants shared 
   <img src="{{< relref "/" >}}images/community_silhouette.png" alt="Community silhouette" width="80">
   <div>
     <strong>Community Resource Sheet</strong><br>
-    Bhogal, J., Caplan, V. F., & Bhogal, S. K. (2026). Resource Sheet: Episode 3: Role of Libraries in Research Support for Scientific Software. Zenodo. <a href="https://doi.org/10.5281/zenodo.20510761" target="_blank">https://doi.org/10.5281/zenodo.20510761.</a>
+    Bhogal, J., Goh, S. N., & Bhogal, S. K. (2026). Resource Sheet: Episode 4: Open Science, Research Infrastructure, and Collaboration. Zenodo. <a href="https://doi.org/10.5281/zenodo.25794691" target="_blank">https://doi.org/10.5281/zenodo.25794691</a>
   </div>
 </div>
 
