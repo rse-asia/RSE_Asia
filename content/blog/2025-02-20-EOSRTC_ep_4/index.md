@@ -102,7 +102,7 @@ View the [session recording](https://youtu.be/6GJZ8mO4t9Q) on YouTube.
 
 The next episode in the series, **"Testing Research Code"** will take place on **February 20, 2025, at 08:30 UTC.** Be sure to register [here](https://us06web.zoom.us/meeting/register/tZArd-GvqzkiGt13BRkCV_4mAIa0uRWeGgeE#/registration) and join the conversation\!
 
-For those who missed Episode 4, a [resources sheet](%20https://doi.org/10.5281/zenodo.14833913) with tips and the [session recording](https://youtu.be/6GJZ8mO4t9Q) on YouTube is available. This series is an excellent opportunity to learn, connect, and grow as we work together to enable open science \- one line of code at a time.
+For those who missed Episode 4, a [resources sheet](https://doi.org/10.5281/zenodo.14833913) with tips and the [session recording](https://youtu.be/6GJZ8mO4t9Q) on YouTube is available. This series is an excellent opportunity to learn, connect, and grow as we work together to enable open science \- one line of code at a time.
 
 *This meetup series is a collaboration between Talarify, RSSE Africa, RSE Asia, AREN, and ReSA.* 
 
