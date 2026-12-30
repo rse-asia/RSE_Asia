@@ -275,10 +275,10 @@ Meanwhile, RSE Asia encourages community members to:
 
 ## Resources:
 
-If you were not able to join the meetup live or would like to revisit it, the [***YouTube video recording***](https://youtu.be/MbvTgTJMTtg%20) of the episode is available.
+If you were not able to join the meetup live or would like to revisit it, the [***YouTube video recording***](https://youtu.be/yr7oIvv5LTU?si=0A-rwtRM-z3HEMB5) of the episode is available.
 
 <p align = "center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/MbvTgTJMTtg?si=ns-PHssZZHRPKK0e" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yr7oIvv5LTU?si=9vDP00yyNb7rXHwQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </p>
 
 Throughout the meetup, the guest, the facilitators, and the participants shared a bunch of useful resources for the community for shared progress. We have compiled it in the form of a Community Resource Sheet. Definitely, check it out\!
