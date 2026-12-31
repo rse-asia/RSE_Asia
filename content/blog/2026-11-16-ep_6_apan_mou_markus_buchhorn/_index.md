@@ -20,6 +20,8 @@ image:
 draft: false
 ---
 
+![](rs_nren_series_banner_episode_6.png)
+
 What makes research infrastructure truly useful? Is it faster networks and more powerful computers, or the people and communities who turn these tools into scientific progress?
 
 These questions shaped the sixth and final episode of the **Research Software and NRENs in Asia** Community Conversation series, organised by the [RSE Asia Association](https://rse-asia.github.io/RSE_Asia/) in collaboration with the [Asia-Pacific Advanced Network (APAN)](https://apan.net/).
