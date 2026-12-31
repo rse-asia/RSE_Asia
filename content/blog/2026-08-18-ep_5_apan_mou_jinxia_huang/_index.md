@@ -170,7 +170,7 @@ Throughout the meetup, the guest, the facilitators, and the participants shared 
   <img src="{{< relref "/" >}}images/community_silhouette.png" alt="Community silhouette" width="80">
   <div>
     <strong>Community Resource Sheet</strong><br>
-    Bhogal, J., Goh, S. N., & Bhogal, S. K. (2026). Resource Sheet: Episode 4: Open Science, Research Infrastructure, and Collaboration. Zenodo. <a href="https://doi.org/10.5281/zenodo.25794691" target="_blank">https://doi.org/10.5281/zenodo.25794691</a>
+    Bhogal, J., & Huang, J. (2026). Episode 5: Connecting Science Across Borders: Realising UNESCO's Open Science Recommendations. Zenodo. <a href="https://doi.org/10.5281/zenodo.25828940" target="_blank">https://doi.org/10.5281/zenodo.25828940</a>
   </div>
 </div>
 
